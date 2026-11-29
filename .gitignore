@@ -1,0 +1,22 @@
+# VM images and disks
+*.iso
+*.ova
+*.vdi
+*.vmdk
+*.qcow2
+.vagrant/
+
+# Secrets
+*.pem
+*.key
+.env
+*credentials*
+*password*
+
+# Heavy network captures
+*.pcap
+*.pcapng
+
+# System
+.DS_Store
+Thumbs.db
